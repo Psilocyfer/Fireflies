@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Fireflies (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "Fireflies (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
